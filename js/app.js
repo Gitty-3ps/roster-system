@@ -62,7 +62,7 @@ import { downloadPDF } from './pdf.js';
 // TODO: this is a hardcoded MVP passcode. Replace with real
 // per-user auth (Firebase Auth, etc.) before this goes further
 // than a small trusted group.
-const ADMIN_PASSCODE = 'GraceBoard2026';
+const ADMIN_PASSCODE = '${{secrets.ADMINPASSCODE}}';
 const ROLE_KEY        = 'graceboard_role';
 
 let role = localStorage.getItem(ROLE_KEY); // 'admin' | 'guest' | null
