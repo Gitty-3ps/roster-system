@@ -56,15 +56,13 @@ import {
 } from './ui.js';
 
 import { downloadPDF } from './pdf.js';
-import { firebaseConfig } from '../firebase-config.js';
-///const app = initializeApp(firebaseConfig);
 
 // ── Access gate (MVP auth) ────────────────────────────────
 //
 // TODO: this is a hardcoded MVP passcode. Replace with real
 // per-user auth (Firebase Auth, etc.) before this goes further
 // than a small trusted group.
-const ADMIN_PASSCODE = firebaseConfig.AdminPasscode;
+const ADMIN_PASSCODE = 'GraceBoard2026';
 const ROLE_KEY        = 'graceboard_role';
 
 let role = localStorage.getItem(ROLE_KEY); // 'admin' | 'guest' | null
