@@ -14,18 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Create Firebase config
-        run: |
-          cat > firebase-config.js <<EOF
-          export const firebaseConfig = {
-            apiKey: "${{ secrets.APIKEY }}",
-            authDomain: "${{ secrets.AUTHDOMAIN }}",
-            projectId: "${{ secrets.PROJECTID }}",
-            storageBucket: "${{ secrets.STORAGEBUCKET }}",
-            messagingSenderId: "${{ secrets.MESSAGINGSENDERID }}",
-            appId: "${{ secrets.APPID }}"
-          };
-          EOF
-      - uses: actions/upload-pages-artifact@v3
+       
+        uses: actions/upload-pages-artifact@v3
         with:
           path: .
-      - uses: actions/deploy-pages@v4
