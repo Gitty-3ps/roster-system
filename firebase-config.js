@@ -10,4 +10,6 @@ export const firebaseConfig = {
   messagingSenderId: "${{ secrets.MESSAGINGSENDERID }}",
 
   appId: "${{ secrets.APPID }}",
+  
+  AdminPasscode: "${{ secrets.ADMINPASSCODE }}",
 };
